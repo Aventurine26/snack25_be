@@ -6,8 +6,8 @@
   "private": true,
   "license": "BSD-3-Clause-Clear",
   "engines": {
-    "node": ">=22",
-    "pnpm": ">=10"
+     "node": "20.x",
+    "pnpm": "10.x"
   },
   "scripts": {
     "preinstall": "sh .husky/set-node.sh",
